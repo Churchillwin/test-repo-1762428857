@@ -1,0 +1,26 @@
+Метод contains() вызывает TypeError при передаче None
+Серьёзность: High
+Метод: contains(string, symbol)
+
+Шаги воспроизведения:
+	1.	Вызвать метод: contains(None, "A")
+	2.	Выполнить тест или запустить функцию вручную.
+
+Ожидаемый результат:
+Метод возвращает False или выбрасывает корректное исключение ValueError c понятным сообщением.
+
+Фактический результат:
+Выбрасывается исключение TypeError: argument of type 'NoneType' is not iterable.
+
+Метод delete_symbol() падает с TypeError при string=None
+Серьёзность: High
+Метод: delete_symbol(string, symbol)
+
+Шаги воспроизведения:
+	1.	Вызвать метод: delete_symbol(None, "S")
+
+Ожидаемый результат:
+Возвращается None / пустая строка / или выбрасывается понятное исключение.
+
+Фактический результат:
+Выбрасывается TypeError, так как метод вызывает contains(None, symbol).
