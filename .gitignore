@@ -1,3 +1,13 @@
+# Python cache
 __pycache__/
 *.pyc
+
+# Env files
 .env
+
+# Allure
+allure-results/
+allure-report/
+
+# OS junk
+.DS_Store
